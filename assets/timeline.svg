@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 244" width="920" height="244" role="img" aria-label="Six years of frontend experience">
+<rect width="920" height="244" rx="10" fill="#0d1117" stroke="#21262d"/>
+<rect x="0" y="0" width="4" height="244" rx="2" fill="#fdb532"/>
+<text x="28" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3" letter-spacing="1.6">SIX YEARS, THREE TEAMS</text>
+<text x="28" y="60" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8b949e">Continuous frontend work since October 2020</text>
+<line x1="28" y1="72" x2="892" y2="72" stroke="#21262d"/>
+<text x="336.7" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">2021</text>
+<line x1="336.7" y1="102" x2="336.7" y2="226" stroke="#21262d"/>
+<text x="428.5" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">2022</text>
+<line x1="428.5" y1="102" x2="428.5" y2="226" stroke="#21262d"/>
+<text x="520.3" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">2023</text>
+<line x1="520.3" y1="102" x2="520.3" y2="226" stroke="#21262d"/>
+<text x="612.1" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">2024</text>
+<line x1="612.1" y1="102" x2="612.1" y2="226" stroke="#21262d"/>
+<text x="703.8" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">2025</text>
+<line x1="703.8" y1="102" x2="703.8" y2="226" stroke="#21262d"/>
+<text x="795.6" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">2026</text>
+<line x1="795.6" y1="102" x2="795.6" y2="226" stroke="#21262d"/>
+<text x="28" y="127" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Informatik Lab</text>
+<text x="28" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Senior Frontend Engineer</text>
+<rect x="589.1" y="116" width="0" height="16" rx="8" fill="#fdb532" opacity="0.92"><animate attributeName="width" from="0" to="293.7" dur="1.2s" begin="0.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.85 0.25 1"/></rect>
+<text x="589.1" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" fill="#8b949e" opacity="0">Oct 2023 — Present<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.90s" fill="freeze"/></text>
+<text x="28" y="165" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Groots Inc Ltd</text>
+<text x="28" y="180" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Software Engineer</text>
+<rect x="367.0" y="154" width="0" height="16" rx="8" fill="#fdb532" opacity="0.92"><animate attributeName="width" from="0" to="206.5" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.85 0.25 1"/></rect>
+<text x="367.0" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" fill="#8b949e" opacity="0">May 2021 — Jul 2023<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.08s" fill="freeze"/></text>
+<text x="28" y="203" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Anysense Co.</text>
+<text x="28" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#8b949e">Frontend Developer</text>
+<rect x="313.8" y="192" width="0" height="16" rx="8" fill="#fdb532" opacity="0.92"><animate attributeName="width" from="0" to="53.2" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.85 0.25 1"/></rect>
+<text x="313.8" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" fill="#8b949e" opacity="0">Oct 2020 — Apr 2021<animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.26s" fill="freeze"/></text>
+<circle cx="882.8" cy="124" r="4" fill="#fdb532"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite" begin="1.4s"/></circle>
+</svg>

@@ -94,7 +94,15 @@
 
 <sub><b>Also:</b> <a href="https://www.lens.co.jp/">Lens</a> — corporate web app, Nuxt · Vuex (10K users) &nbsp;|&nbsp; <a href="https://e-resident.jp/">E-resident</a> — survey-driven search, React · SCSS (17K users) &nbsp;|&nbsp; Shareel — social booking with Socket.io chat, Nuxt · Vuex (25K users) &nbsp;|&nbsp; <a href="https://github.com/tanvir510/react-quiz-app">React Quiz App</a> — WordPress plugin with a React admin over the WP REST API</sub>
 
+<p align="center">
+  <img src="assets/reach.svg" width="100%" alt="Products shipped: 6 years, 8 products, 95K people reached">
+</p>
+
 ## Experience
+
+<p align="center">
+  <img src="assets/timeline.svg" width="100%" alt="Six years, three teams: Anysense 2020-21, Groots 2021-23, Informatik Lab 2023-present">
+</p>
 
 <table width="100%">
 <tr>
