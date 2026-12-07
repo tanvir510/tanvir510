@@ -58,16 +58,16 @@ Claude Code and ChatGPT day to day, and review every AI-generated change before 
 
 ### Selected work
 
-| Project | What I built | Stack |
-|---|---|---|
-| **[PayToMe](https://www.paytome.co)** <br> All-in-one FinTech platform | Payment, onboarding and dashboard UIs with Stripe and Plaid. Onboarded 100+ companies in six months; KYC/KYB flows for 500+ paying users. | Next.js · TypeScript · MUI · Redux |
-| **[ShipAndStorage](https://www.shipandstorage.com)** <br> Logistics & warehousing | Multi-step order and shipping flows, pricing calculators and admin dashboards across a multi-app monorepo. | Next.js · TypeScript · Tailwind · TanStack Query |
-| **[Otsuki Dental](https://www.otsuki-dental.net/)** <br> Clinic booking platform | Custom appointment calendar and booking management, pixel-perfect UI from design, multiple API integrations. | React · MUI · Redux · SCSS |
-| **[Honnetenshoku](https://honnetenshoku.com/)** <br> Job-change platform | UI implementation and API integration across the candidate-facing app, with performance tuning. | React · Redux · SCSS |
-| **[E-resident](https://e-resident.jp/)** <br> Survey-driven search | User and admin panels; search results derived from multi-step survey answers. | React · Axios · SCSS |
-| **[Start Juice Bar](https://www.thejuiceconsultant.com/)** <br> Consultancy site | Built from scratch with client- and server-side validation and module-scoped styling. | Next.js · TypeScript · SCSS |
-| **[Lens](https://www.lens.co.jp/)** <br> Corporate web app | Built from scratch with validation on both ends and centralised state. | Nuxt · Vuex · JavaScript |
-| **Shareel** <br> Social booking app | Built from scratch with admin panel — Socket.io chat, image cropping, booking-time management, social login and charts. | Nuxt · Vuex · Socket.io · ApexCharts |
+| Project | What I built | Stack | Scale |
+|---|---|---|---|
+| **[PayToMe](https://www.paytome.co)** <br> All-in-one FinTech platform | Payment, onboarding and dashboard UIs with Stripe and Plaid. Onboarded 100+ companies in six months; KYC/KYB flows for 500+ paying users. | Next.js · TypeScript · MUI · Redux | 2K active users |
+| **[ShipAndStorage](https://www.shipandstorage.com)** <br> Logistics & warehousing | Multi-step order and shipping flows, pricing calculators and admin dashboards across a multi-app monorepo. | Next.js · TypeScript · Tailwind · TanStack Query | — |
+| **[Otsuki Dental](https://www.otsuki-dental.net/)** <br> Clinic booking platform | Custom appointment calendar and booking management, pixel-perfect UI from design, multiple API integrations. | React · MUI · Redux · SCSS | 12K active users |
+| **[Honnetenshoku](https://honnetenshoku.com/)** <br> Job-change platform | UI implementation and API integration across the candidate-facing app, with performance tuning. | React · Redux · SCSS | 22K active users |
+| **[E-resident](https://e-resident.jp/)** <br> Survey-driven search | User and admin panels; search results derived from multi-step survey answers. | React · Axios · SCSS | 17K active users |
+| **[Start Juice Bar](https://www.thejuiceconsultant.com/)** <br> Consultancy site | Built from scratch with client- and server-side validation and module-scoped styling. | Next.js · TypeScript · SCSS | 2K active users |
+| **[Lens](https://www.lens.co.jp/)** <br> Corporate web app | Built from scratch with validation on both ends and centralised state. | Nuxt · Vuex · JavaScript | 10K+ active users |
+| **Shareel** <br> Social booking app | Built from scratch with admin panel — Socket.io chat, image cropping, booking-time management, social login and charts. | Nuxt · Vuex · Socket.io · ApexCharts | 25K active users |
 
 ---
 
