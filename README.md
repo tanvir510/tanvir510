@@ -132,33 +132,27 @@
 <table width="100%">
 <tr>
 <td width="30%"><a href="https://github.com/tanvir510/hishabee-ecommerce"><b>hishabee&#8209;ecommerce</b></a></td>
-<td width="42%"><sub>Storefront with catalogue and cart</sub></td>
-<td width="28%" align="right"><sub>Next.js · Redux Toolkit · Tailwind</sub></td>
+<td><sub>Storefront with catalogue and cart &nbsp;—&nbsp; <b>Next.js · Redux Toolkit · Tailwind</b></sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/webmanaza-bookshop"><b>webmanaza&#8209;bookshop</b></a></td>
-<td><sub>Bookshop with product pages and cart</sub></td>
-<td align="right"><sub>Next.js · TypeScript · Redux</sub></td>
+<td><sub>Online bookshop with product pages and cart &nbsp;—&nbsp; <b>Next.js · TypeScript · Redux Toolkit</b></sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/dolami-avatown"><b>dolami&#8209;avatown</b></a></td>
-<td><sub>Avatar marketplace with filtering</sub></td>
-<td align="right"><sub>Next.js · TypeScript · Swiper</sub></td>
+<td><sub>Avatar marketplace with listing and filtering &nbsp;—&nbsp; <b>Next.js · TypeScript · Swiper</b></sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/react-quiz-app"><b>react&#8209;quiz&#8209;app</b></a></td>
-<td><sub>WordPress plugin with a React admin</sub></td>
-<td align="right"><sub>React · WordPress · Tailwind</sub></td>
+<td><sub>WordPress plugin with a React admin &nbsp;—&nbsp; <b>React · WordPress · WP REST API</b></sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/realtime-chat-app"><b>realtime&#8209;chat&#8209;app</b></a></td>
-<td><sub>Real-time chat on an Express server</sub></td>
-<td align="right"><sub>React · Socket.IO · Express</sub></td>
+<td><sub>Real-time chat on an Express server &nbsp;—&nbsp; <b>React · Socket.IO · Express</b></sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/fametonic-app"><b>fametonic&#8209;app</b></a></td>
-<td><sub>Landing page on the App Router</sub></td>
-<td align="right"><sub>Next.js 15 · TypeScript</sub></td>
+<td><sub>Landing page on the Next.js 15 App Router &nbsp;—&nbsp; <b>Next.js 15 · TypeScript</b></sub></td>
 </tr>
 </table>
 
