@@ -132,32 +132,32 @@
 <table width="100%">
 <tr>
 <td width="30%"><a href="https://github.com/tanvir510/hishabee-ecommerce"><b>hishabee&#8209;ecommerce</b></a></td>
-<td width="42%"><sub>E-commerce storefront with product catalogue and cart</sub></td>
+<td width="42%"><sub>Storefront with catalogue and cart</sub></td>
 <td width="28%" align="right"><sub>Next.js · Redux Toolkit · Tailwind</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/webmanaza-bookshop"><b>webmanaza&#8209;bookshop</b></a></td>
-<td><sub>Online bookshop with product pages, carousels and cart state</sub></td>
+<td><sub>Bookshop with product pages and cart</sub></td>
 <td align="right"><sub>Next.js · TypeScript · Redux</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/dolami-avatown"><b>dolami&#8209;avatown</b></a></td>
-<td><sub>Avatar marketplace with listing, filtering and detail pages</sub></td>
+<td><sub>Avatar marketplace with filtering</sub></td>
 <td align="right"><sub>Next.js · TypeScript · Swiper</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/react-quiz-app"><b>react&#8209;quiz&#8209;app</b></a></td>
-<td><sub>WordPress plugin with a React admin over the WP REST API</sub></td>
+<td><sub>WordPress plugin with a React admin</sub></td>
 <td align="right"><sub>React · WordPress · Tailwind</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/realtime-chat-app"><b>realtime&#8209;chat&#8209;app</b></a></td>
-<td><sub>Real-time chat with emoji and auto-scroll, on an Express server</sub></td>
+<td><sub>Real-time chat on an Express server</sub></td>
 <td align="right"><sub>React · Socket.IO · Express</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/fametonic-app"><b>fametonic&#8209;app</b></a></td>
-<td><sub>Landing page on the Next.js 15 App Router</sub></td>
+<td><sub>Landing page on the App Router</sub></td>
 <td align="right"><sub>Next.js 15 · TypeScript</sub></td>
 </tr>
 </table>
