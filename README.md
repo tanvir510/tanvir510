@@ -136,7 +136,7 @@
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/webmanaza-bookshop"><b>webmanaza&#8209;bookshop</b></a></td>
-<td><sub>Online bookshop with product pages and cart &nbsp;—&nbsp; <b>Next.js · TypeScript · Redux Toolkit</b></sub></td>
+<td><sub>Online bookshop with product pages &nbsp;—&nbsp; <b>Next.js · TypeScript · Redux</b></sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/dolami-avatown"><b>dolami&#8209;avatown</b></a></td>
