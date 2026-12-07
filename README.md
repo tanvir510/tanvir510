@@ -61,7 +61,7 @@ Claude Code and ChatGPT day to day, and review every AI-generated change before 
 | Project | What I built | Stack | Scale |
 |---|---|---|---|
 | **[PayToMe](https://www.paytome.co)** <br> All-in-one FinTech platform | Payment, onboarding and dashboard UIs with Stripe and Plaid. Onboarded 100+ companies in six months; KYC/KYB flows for 500+ paying users. | Next.js · TypeScript · MUI · Redux | 2K active users |
-| **[ShipAndStorage](https://www.shipandstorage.com)** <br> Logistics & warehousing | Multi-step order and shipping flows, pricing calculators and admin dashboards across a multi-app monorepo. | Next.js · TypeScript · Tailwind · TanStack Query | — |
+| **[ShipAndStorage](https://www.shipandstorage.com)** <br> Logistics & warehousing | Multi-step order and shipping flows, pricing calculators and admin dashboards across a multi-app monorepo. | Next.js · TypeScript · Tailwind · TanStack Query | 5K active users |
 | **[Otsuki Dental](https://www.otsuki-dental.net/)** <br> Clinic booking platform | Custom appointment calendar and booking management, pixel-perfect UI from design, multiple API integrations. | React · MUI · Redux · SCSS | 12K active users |
 | **[Honnetenshoku](https://honnetenshoku.com/)** <br> Job-change platform | UI implementation and API integration across the candidate-facing app, with performance tuning. | React · Redux · SCSS | 22K active users |
 | **[E-resident](https://e-resident.jp/)** <br> Survey-driven search | User and admin panels; search results derived from multi-step survey answers. | React · Axios · SCSS | 17K active users |
