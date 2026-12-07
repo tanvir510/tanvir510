@@ -17,9 +17,9 @@
 <td width="33%" valign="top">
 <a href="https://www.paytome.co"><img src="assets/work-paytome.jpg" width="100%" alt="PayToMe"></a><br>
 <b>PayToMe</b> · FinTech<br>
-<sub>Payments platform — Stripe and Plaid onboarding with KYC/KYB dashboards. 100+ companies in six months.</sub><br>
+<sub>Payments platform — Stripe and Plaid onboarding with KYC/KYB dashboards.</sub><br>
 <sub><code>Next.js</code> <code>TypeScript</code> <code>Stripe</code> <code>Plaid</code></sub><br>
-<sub>2K active users · <a href="https://www.paytome.co">Live&nbsp;↗</a></sub>
+<sub>100+ companies · 2K users · <a href="https://www.paytome.co">Live&nbsp;↗</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.shipandstorage.com"><img src="assets/work-shipandstorage.jpg" width="100%" alt="ShipAndStorage"></a><br>
@@ -96,7 +96,7 @@
 
 ## Stack
 
-| | |
+| Area | Tools |
 |---|---|
 | **Core** | React · Next.js · TypeScript · JavaScript ES6+ |
 | **Styling** | Tailwind CSS · shadcn/ui · Material UI · Sass · HTML5 / CSS3 |
@@ -108,7 +108,7 @@
 
 ## Open source
 
-| Repository | |
+| Repository | Stack |
 |---|---|
 | [hishabee-ecommerce](https://github.com/tanvir510/hishabee-ecommerce) | Next.js App Router · Redux Toolkit · Tailwind |
 | [webmanaza-bookshop](https://github.com/tanvir510/webmanaza-bookshop) | Next.js · TypeScript · Redux Toolkit |
