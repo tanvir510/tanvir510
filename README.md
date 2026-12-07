@@ -131,8 +131,8 @@
 
 <table width="100%">
 <tr>
-<td width="24%"><a href="https://github.com/tanvir510/hishabee-ecommerce"><b>hishabee-ecommerce</b></a></td>
-<td width="48%"><sub>E-commerce storefront with product catalogue and cart</sub></td>
+<td width="30%"><a href="https://github.com/tanvir510/hishabee-ecommerce"><b>hishabee-ecommerce</b></a></td>
+<td width="42%"><sub>E-commerce storefront with product catalogue and cart</sub></td>
 <td width="28%" align="right"><sub>Next.js · Redux Toolkit · Tailwind</sub></td>
 </tr>
 <tr>
