@@ -1,13 +1,21 @@
 <img src="assets/github-banner.jpg" alt="Tanvir Ahammad Chy — Senior Frontend Engineer" width="100%">
 
+<h3 align="center">Senior Frontend Engineer &nbsp;·&nbsp; React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; TypeScript</h3>
+
 <p align="center">
-  <b>Senior Frontend Engineer</b> &nbsp;·&nbsp; React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; TypeScript<br>
-  <sub>Six years building production web apps for FinTech, SaaS and logistics.<br>
-  Dhaka, Bangladesh · GMT+6 · Open to remote, hybrid or on-site</sub><br><br>
-  <a href="https://tanvirchy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/tanvir510/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tanvirchy.dev@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/tanvir510?tab=repositories"><img src="https://img.shields.io/badge/Repositories-111111?style=flat-square&logo=github&logoColor=white" alt="Repositories"></a>
+  <i>Six years turning Figma into production web apps — payment flows, onboarding and<br>
+  KYC/KYB dashboards for FinTech and SaaS, plus logistics and healthcare booking platforms.</i>
+</p>
+
+<p align="center">
+  <a href="https://tanvirchy.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=FDB532&labelColor=111111" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/tanvir510/"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=FDB532&labelColor=111111" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:tanvirchy.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=maildotru&logoColor=FDB532&labelColor=111111" alt="Email"></a>&nbsp;
+  <a href="https://github.com/tanvir510?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-111111?style=for-the-badge&logo=github&logoColor=FDB532&labelColor=111111" alt="Repositories"></a>
+</p>
+
+<p align="center">
+  <sub><b>Dhaka, Bangladesh</b> · GMT+6 &nbsp;|&nbsp; Open to remote, hybrid or on-site &nbsp;|&nbsp; Notice period: 1 month</sub>
 </p>
 
 ## Selected work
@@ -88,40 +96,82 @@
 
 ## Experience
 
-| Company | Role | Period |
-|---|---|---|
-| **Informatik Lab** — Dhaka, Bangladesh | Senior Frontend Engineer | Oct 2023 – Present |
-| **Groots Inc Ltd** — Dhaka, Bangladesh | Software Engineer | May 2021 – Jul 2023 |
-| **Anysense Co.** — Japan, remote | Frontend Developer | Oct 2020 – Apr 2021 |
+<table width="100%">
+<tr>
+<td width="30%" valign="top"><b>Informatik Lab</b><br><sub>Dhaka, Bangladesh · On-site</sub></td>
+<td width="52%" valign="top">Senior Frontend Engineer<br><sub>Next.js + TypeScript SaaS monorepo, lifting retention 20%. Led Stripe and Plaid for 500+ users; KYC/KYB cut security incidents 75%. Improved load performance 30%.</sub></td>
+<td width="18%" valign="top" align="right"><sub>Oct 2023 — Present</sub></td>
+</tr>
+<tr>
+<td valign="top"><b>Groots Inc Ltd</b><br><sub>Dhaka, Bangladesh · On-site</sub></td>
+<td valign="top">Software Engineer<br><sub>Dental booking platform with a custom appointment calendar. Conditional-logic form builder that cut manual data entry 40%.</sub></td>
+<td valign="top" align="right"><sub>May 2021 — Jul 2023</sub></td>
+</tr>
+<tr>
+<td valign="top"><b>Anysense Co.</b><br><sub>Japan · Remote</sub></td>
+<td valign="top">Frontend Developer<br><sub>Dropshipping sites handling thousands of product listings. HRM system on Pusher and Vuex, plus an Airbnb-style booking site.</sub></td>
+<td valign="top" align="right"><sub>Oct 2020 — Apr 2021</sub></td>
+</tr>
+</table>
 
 ## Stack
 
-| Area | Tools |
-|---|---|
-| **Core** | React · Next.js · TypeScript · JavaScript ES6+ |
-| **Styling** | Tailwind CSS · shadcn/ui · Material UI · Sass · HTML5 / CSS3 |
-| **State & data** | Redux · Zustand · TanStack Query · REST APIs |
-| **Testing & perf** | Jest · React Testing Library · Playwright · Lighthouse |
-| **Delivery** | Git · Docker · Vercel · CI/CD · Agile / Jira |
-| **AI-assisted** | GitHub Copilot · Claude Code · ChatGPT — every generated change reviewed |
-| **Also worked with** | Vue · Nuxt · Node.js · Bootstrap |
+<table width="100%">
+<tr><td width="20%" valign="top"><b>Core</b></td><td valign="top">React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; JavaScript ES6+</td></tr>
+<tr><td valign="top"><b>Styling &amp; UI</b></td><td valign="top">Tailwind CSS &nbsp;·&nbsp; shadcn/ui &nbsp;·&nbsp; Material UI &nbsp;·&nbsp; Sass &nbsp;·&nbsp; HTML5 / CSS3 &nbsp;·&nbsp; Framer Motion</td></tr>
+<tr><td valign="top"><b>State &amp; data</b></td><td valign="top">Redux &nbsp;·&nbsp; Zustand &nbsp;·&nbsp; TanStack Query &nbsp;·&nbsp; REST APIs</td></tr>
+<tr><td valign="top"><b>Testing &amp; perf</b></td><td valign="top">Jest &nbsp;·&nbsp; React Testing Library &nbsp;·&nbsp; Playwright &nbsp;·&nbsp; Lighthouse &nbsp;·&nbsp; Core Web Vitals</td></tr>
+<tr><td valign="top"><b>Integrations</b></td><td valign="top">Stripe &nbsp;·&nbsp; Plaid (KYC/KYB) &nbsp;·&nbsp; FedEx &amp; DHL &nbsp;·&nbsp; Socket.IO &nbsp;·&nbsp; Pusher</td></tr>
+<tr><td valign="top"><b>Delivery</b></td><td valign="top">Git / GitHub &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Vercel &nbsp;·&nbsp; CI/CD &nbsp;·&nbsp; Agile / Jira</td></tr>
+<tr><td valign="top"><b>AI-assisted</b></td><td valign="top">GitHub Copilot &nbsp;·&nbsp; Claude Code &nbsp;·&nbsp; ChatGPT &nbsp;<sub>— every generated change reviewed before it ships</sub></td></tr>
+<tr><td valign="top"><b>Also worked with</b></td><td valign="top"><sub>Vue &nbsp;·&nbsp; Nuxt &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Bootstrap &nbsp;·&nbsp; WordPress</sub></td></tr>
+</table>
 
 ## Open source
 
-| Repository | Stack |
-|---|---|
-| [hishabee-ecommerce](https://github.com/tanvir510/hishabee-ecommerce) | Next.js App Router · Redux Toolkit · Tailwind |
-| [webmanaza-bookshop](https://github.com/tanvir510/webmanaza-bookshop) | Next.js · TypeScript · Redux Toolkit |
-| [dolami-avatown](https://github.com/tanvir510/dolami-avatown) | Next.js · TypeScript · Swiper |
-| [react-quiz-app](https://github.com/tanvir510/react-quiz-app) | WordPress plugin with a React admin over the WP REST API |
-| [realtime-chat-app](https://github.com/tanvir510/realtime-chat-app) | React · Socket.IO · Express |
-| [fametonic-app](https://github.com/tanvir510/fametonic-app) | Next.js 15 App Router · TypeScript |
+<table width="100%">
+<tr>
+<td width="26%"><a href="https://github.com/tanvir510/hishabee-ecommerce"><b>hishabee-ecommerce</b></a></td>
+<td width="56%"><sub>E-commerce storefront with product catalogue and cart</sub></td>
+<td width="18%" align="right"><sub>Next.js · Redux Toolkit · Tailwind</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/tanvir510/webmanaza-bookshop"><b>webmanaza-bookshop</b></a></td>
+<td><sub>Online bookshop with product pages, carousels and cart state</sub></td>
+<td align="right"><sub>Next.js · TypeScript · Redux</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/tanvir510/dolami-avatown"><b>dolami-avatown</b></a></td>
+<td><sub>Avatar marketplace with listing, filtering and detail pages</sub></td>
+<td align="right"><sub>Next.js · TypeScript · Swiper</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/tanvir510/react-quiz-app"><b>react-quiz-app</b></a></td>
+<td><sub>WordPress plugin with a React admin over the WP REST API</sub></td>
+<td align="right"><sub>React · WordPress · Tailwind</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/tanvir510/realtime-chat-app"><b>realtime-chat-app</b></a></td>
+<td><sub>Real-time chat with emoji and auto-scroll, on an Express server</sub></td>
+<td align="right"><sub>React · Socket.IO · Express</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/tanvir510/fametonic-app"><b>fametonic-app</b></a></td>
+<td><sub>Landing page on the Next.js 15 App Router</sub></td>
+<td align="right"><sub>Next.js 15 · TypeScript</sub></td>
+</tr>
+</table>
 
 ---
 
+<h3 align="center">Have a product that needs a frontend it deserves?</h3>
+
 <p align="center">
-  <sub>Have a product that needs a frontend it deserves?<br>
-  <a href="mailto:tanvirchy.dev@gmail.com">tanvirchy.dev@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/tanvir510/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://tanvirchy.vercel.app/">tanvirchy.vercel.app</a></sub>
+  <i>Open to senior frontend roles and selected freelance work — remote, hybrid or on-site.</i>
+</p>
+
+<p align="center">
+  <a href="mailto:tanvirchy.dev@gmail.com"><img src="https://img.shields.io/badge/tanvirchy.dev@gmail.com-FDB532?style=for-the-badge&logo=maildotru&logoColor=111111&labelColor=FDB532" alt="Email"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/tanvir510/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FDB532&labelColor=111111" alt="LinkedIn"></a>&nbsp;
+  <a href="https://tanvirchy.vercel.app/"><img src="https://img.shields.io/badge/tanvirchy.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=FDB532&labelColor=111111" alt="Portfolio"></a>
 </p>
