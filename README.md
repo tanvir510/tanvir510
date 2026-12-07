@@ -117,7 +117,7 @@
 ## Stack
 
 <table width="100%">
-<tr><td width="20%" valign="top"><b>Core</b></td><td valign="top">React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; JavaScript ES6+</td></tr>
+<tr><td width="24%" valign="top"><b>Core</b></td><td valign="top">React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; JavaScript ES6+</td></tr>
 <tr><td valign="top"><b>Styling &amp; UI</b></td><td valign="top">Tailwind CSS &nbsp;·&nbsp; shadcn/ui &nbsp;·&nbsp; Material UI &nbsp;·&nbsp; Sass &nbsp;·&nbsp; HTML5 / CSS3 &nbsp;·&nbsp; Framer Motion</td></tr>
 <tr><td valign="top"><b>State &amp; data</b></td><td valign="top">Redux &nbsp;·&nbsp; Zustand &nbsp;·&nbsp; TanStack Query &nbsp;·&nbsp; REST APIs</td></tr>
 <tr><td valign="top"><b>Testing &amp; perf</b></td><td valign="top">Jest &nbsp;·&nbsp; React Testing Library &nbsp;·&nbsp; Playwright &nbsp;·&nbsp; Lighthouse &nbsp;·&nbsp; Core Web Vitals</td></tr>
@@ -131,9 +131,9 @@
 
 <table width="100%">
 <tr>
-<td width="26%"><a href="https://github.com/tanvir510/hishabee-ecommerce"><b>hishabee-ecommerce</b></a></td>
-<td width="56%"><sub>E-commerce storefront with product catalogue and cart</sub></td>
-<td width="18%" align="right"><sub>Next.js · Redux Toolkit · Tailwind</sub></td>
+<td width="24%"><a href="https://github.com/tanvir510/hishabee-ecommerce"><b>hishabee-ecommerce</b></a></td>
+<td width="48%"><sub>E-commerce storefront with product catalogue and cart</sub></td>
+<td width="28%" align="right"><sub>Next.js · Redux Toolkit · Tailwind</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/tanvir510/webmanaza-bookshop"><b>webmanaza-bookshop</b></a></td>
